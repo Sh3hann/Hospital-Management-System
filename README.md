@@ -68,24 +68,24 @@ graph LR
 
 ```text
 Hospital-Management-System/
-├── frontend/
-│   ├── index.html             # SPA shell entry point
-│   ├── css/styles.css         # Application styling
-│   └── js/
-│       ├── app.js             # Router & global application state
-│       ├── api.js             # Authenticated REST client
-│       ├── rbac.js            # Role-based navigation & permissions
-│       ├── utils.js           # Formatting & UI helpers
-│       └── pages/             # Module views (patients, doctors, emr, lab, pharmacy, billing, reports, staff, users)
-├── backend/
-│   ├── index.js               # Express entry point & static serving
-│   ├── .env.example           # Environment template
-│   ├── config/db.js           # MySQL connection pool & query helpers
-│   ├── middleware/            # JWT auth & audit trail middleware
-│   ├── routes/                # 13 REST domain routers
-│   ├── utils/scheduler.js     # Automated backup cron scheduler
-│   └── db/                    # SQL schema, migration, seeders & backup logic
-└── package.json
+â”œâ”€â”€ frontend/
+â”‚   â”œâ”€â”€ index.html             # SPA shell entry point
+â”‚   â”œâ”€â”€ css/styles.css         # Application styling
+â”‚   â””â”€â”€ js/
+â”‚       â”œâ”€â”€ app.js             # Router & global application state
+â”‚       â”œâ”€â”€ api.js             # Authenticated REST client
+â”‚       â”œâ”€â”€ rbac.js            # Role-based navigation & permissions
+â”‚       â”œâ”€â”€ utils.js           # Formatting & UI helpers
+â”‚       â””â”€â”€ pages/             # Module views (patients, doctors, emr, lab, pharmacy, billing, reports, staff, users)
+â”œâ”€â”€ backend/
+â”‚   â”œâ”€â”€ index.js               # Express entry point & static serving
+â”‚   â”œâ”€â”€ .env.example           # Environment template
+â”‚   â”œâ”€â”€ config/db.js           # MySQL connection pool & query helpers
+â”‚   â”œâ”€â”€ middleware/            # JWT auth & audit trail middleware
+â”‚   â”œâ”€â”€ routes/                # 13 REST domain routers
+â”‚   â”œâ”€â”€ utils/scheduler.js     # Automated backup cron scheduler
+â”‚   â””â”€â”€ db/                    # SQL schema, migration, seeders & backup logic
+â””â”€â”€ package.json
 ```
 
 </details>
@@ -184,12 +184,12 @@ Open **http://localhost:3000** in your browser.
 
 ## License
 
-Released under the [MIT License](LICENSE) © 2026 [Akil Shehan](https://github.com/Sh3hann).
+Released under the [MIT License](LICENSE) Â© 2026 [Akil Shehan](https://github.com/Sh3hann).
 
 <div align="center">
 
 <a href="https://itzshehan.xyz/"><img src="https://img.shields.io/badge/Portfolio-itzshehan.xyz-f59e0b?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-<a href="https://www.linkedin.com/in/akil-shehan-b808b340b"><img src="https://img.shields.io/badge/LinkedIn-Akil_Shehan-0077b5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://www.linkedin.com/in/akil-shehan"><img src="https://img.shields.io/badge/LinkedIn-Akil_Shehan-0077b5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="https://github.com/Sh3hann"><img src="https://img.shields.io/badge/GitHub-@Sh3hann-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
 
 </div>
