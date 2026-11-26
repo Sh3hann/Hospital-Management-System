@@ -68,24 +68,24 @@ graph LR
 
 ```text
 Hospital-Management-System/
-â”œâ”€â”€ frontend/
-â”‚   â”œâ”€â”€ index.html             # SPA shell entry point
-â”‚   â”œâ”€â”€ css/styles.css         # Application styling
-â”‚   â””â”€â”€ js/
-â”‚       â”œâ”€â”€ app.js             # Router & global application state
-â”‚       â”œâ”€â”€ api.js             # Authenticated REST client
-â”‚       â”œâ”€â”€ rbac.js            # Role-based navigation & permissions
-â”‚       â”œâ”€â”€ utils.js           # Formatting & UI helpers
-â”‚       â””â”€â”€ pages/             # Module views (patients, doctors, emr, lab, pharmacy, billing, reports, staff, users)
-â”œâ”€â”€ backend/
-â”‚   â”œâ”€â”€ index.js               # Express entry point & static serving
-â”‚   â”œâ”€â”€ .env.example           # Environment template
-â”‚   â”œâ”€â”€ config/db.js           # MySQL connection pool & query helpers
-â”‚   â”œâ”€â”€ middleware/            # JWT auth & audit trail middleware
-â”‚   â”œâ”€â”€ routes/                # 13 REST domain routers
-â”‚   â”œâ”€â”€ utils/scheduler.js     # Automated backup cron scheduler
-â”‚   â””â”€â”€ db/                    # SQL schema, migration, seeders & backup logic
-â””â”€â”€ package.json
+├── frontend/
+│   ├── index.html             # SPA shell entry point
+│   ├── css/styles.css         # Application styling
+│   └── js/
+│       ├── app.js             # Router & global application state
+│       ├── api.js             # Authenticated REST client
+│       ├── rbac.js            # Role-based navigation & permissions
+│       ├── utils.js           # Formatting & UI helpers
+│       └── pages/             # Module views (patients, doctors, emr, lab, pharmacy, billing, reports, staff, users)
+├── backend/
+│   ├── index.js               # Express entry point & static serving
+│   ├── .env.example           # Environment template
+│   ├── config/db.js           # MySQL connection pool & query helpers
+│   ├── middleware/            # JWT auth & audit trail middleware
+│   ├── routes/                # 13 REST domain routers
+│   ├── utils/scheduler.js     # Automated backup cron scheduler
+│   └── db/                    # SQL schema, migration, seeders & backup logic
+└── package.json
 ```
 
 </details>
@@ -184,7 +184,7 @@ Open **http://localhost:3000** in your browser.
 
 ## License
 
-Released under the [MIT License](LICENSE) Â© 2026 [Akil Shehan](https://github.com/Sh3hann).
+Released under the [MIT License](LICENSE) © 2026 [Akil Shehan](https://github.com/Sh3hann).
 
 <div align="center">
 
